@@ -6,6 +6,7 @@ frontend:
         - npm ci
     build:
       commands:
+        - env | grep -e OPEN_EXCHANGE_RATES_API_KEY >> .env.local
         - npm run build
   artifacts:
     baseDirectory: .next

@@ -1,0 +1,11 @@
+{
+  "name": "currency-exchange-app",
+  "platform": "WEB_COMPUTE",
+  "customRules": [
+    {
+      "source": "/<*>",
+      "target": "/index.html",
+      "status": "404-200"
+    }
+  ]
+}

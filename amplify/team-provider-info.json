@@ -1,0 +1,15 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-currencyexchangeapp-dev-8e665-authRole",
+      "UnauthRoleArn": "arn:aws:iam::342857646762:role/amplify-currencyexchangeapp-dev-8e665-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::342857646762:role/amplify-currencyexchangeapp-dev-8e665-authRole",
+      "Region": "eu-central-1",
+      "DeploymentBucketName": "amplify-currencyexchangeapp-dev-8e665-deployment",
+      "UnauthRoleName": "amplify-currencyexchangeapp-dev-8e665-unauthRole",
+      "StackName": "amplify-currencyexchangeapp-dev-8e665",
+      "StackId": "arn:aws:cloudformation:eu-central-1:342857646762:stack/amplify-currencyexchangeapp-dev-8e665/433f2bd0-0016-11f1-a3e2-06d3570e6c71",
+      "AmplifyAppId": "d1kihlu0b1kfle"
+    }
+  }
+}
